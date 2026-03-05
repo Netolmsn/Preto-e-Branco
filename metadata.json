@@ -1,0 +1,5 @@
+{
+  "name": "Preto & Branco Motel",
+  "description": "Site oficial do Preto & Branco Motel (Gato Preto). Tradição, conforto e discrição na região Sudoeste de Goiânia.",
+  "requestFramePermissions": ["geolocation"]
+}
